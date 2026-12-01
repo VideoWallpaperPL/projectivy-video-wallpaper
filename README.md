@@ -19,22 +19,26 @@ Follow the [Android TV installation instructions](#install-on-android-tv) after 
 
 ## Screenshots
 
-![Wallpaper library with audio and clip length controls, a preview, and three selected videos](docs/screenshots/library.png)
+The v0.8 app screens below use generated demo artwork. [v0.8 Reddit post](https://www.reddit.com/r/Projectivy_Launcher/comments/1y7hpfm/update_i_rebuilt_my_projectivy_video_wallpaper/)
 
-![Select wallpapers dialog with three videos checked for Projectivy to rotate through](docs/screenshots/selection.png)
+![v0.8 wallpaper library with 1080p selected, a video preview, and a six-column grid of saved clips](docs/screenshots/library.png)
+
+| Select wallpapers | Trim a clip in Advanced mode |
+| --- | --- |
+| ![Two wallpapers selected in the thumbnail picker](docs/screenshots/selection.png) | ![Clip editor with a video preview and start and end handles on the timeline](docs/screenshots/advanced-trim.png) |
 
 <details>
-<summary>Wallpaper actions, download notice, and progress</summary>
+<summary>Wallpaper actions</summary>
 
-![Selected wallpaper with Set background and Delete actions](docs/screenshots/actions.png)
-
-![First-use content rights notice before a download](docs/screenshots/download-notice.png)
-
-![Animated progress bar during the search for a compatible 720p source](docs/screenshots/download-progress.png)
+![Wallpaper actions for setting the background, saving an MP4 copy, or deleting the saved clip](docs/screenshots/actions.png)
 
 </details>
 
-These v0.7 screenshots use original sample artwork.
+### On the Projectivy home screen
+
+Projectivy Launcher on a Philips Android TV, playing the snowman wallpaper featured in the launch post. [Original Reddit post](https://www.reddit.com/r/Projectivy_Launcher/comments/1y3p2kt/i_wanted_easy_way_to_add_youtube_videos_as/)
+
+![Projectivy home screen with app shortcuts over a snowy scene with three snowmen](docs/screenshots/projectivy-home.png)
 
 ## Features
 
